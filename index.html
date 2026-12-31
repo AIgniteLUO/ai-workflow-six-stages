@@ -457,6 +457,7 @@ footer .f-title{font-family:var(--serif);font-weight:700;color:var(--ink-2);marg
     <div class="hero-meta">
       <span><i class="fa-solid fa-user-pen"></i>作者：czm</span>
       <span><i class="fa-regular fa-clock"></i>深度阅读 · 约 45 分钟</span>
+      <span><i class="fa-solid fa-rotate"></i>2026-12-31 更新版 · 结合 2026 下半年 X / LINUX DO 最新讨论修订</span>
     </div>
   </div>
   <figure class="hero-figure reveal">
@@ -619,6 +620,7 @@ footer .f-title{font-family:var(--serif);font-weight:700;color:var(--ink-2);marg
   <blockquote class="pull reveal">
     <p>任务越短、风险越低，越适合直接对话；<br>任务越长、影响越大，越需要显式阶段和持久化材料。</p>
   </blockquote>
+  <p class="reveal">补一句 2026 年的新语境：Vibe Coding 的发明者 Karpathy 本人在 2026 年 2 月的一周年帖里，亲手把这个词"退休"了——它适合一次性原型和 demo；专业场景的默认工作方式，他改叫 <strong>Agentic Engineering</strong>：99% 的时间不直接写代码，而是编排 Agent 并做监督（oversight），"Engineering"强调这件事有技艺、可以学、可以精进。本文讲的六个阶段，正是 Agentic Engineering 的一种答案。</p>
   <p class="reveal">工作流不必覆盖所有任务。返工代价较高时，再把容易被忽略的工程步骤放回流程。这个直播需求跨终端、跨业务域、涉及隐私规则、要分批发布，<em>几乎踩中了上面每一条</em>，所以它是本文的主角。</p>
 </section>
 
@@ -644,6 +646,9 @@ footer .f-title{font-family:var(--serif);font-weight:700;color:var(--ink-2);marg
         <tr><td>垂直切片</td><td>一次切穿所有技术层、能独立演示验证的小任务，对应的是按技术层"横切"</td></tr>
         <tr><td>Context Rot</td><td>输入越长，模型表现越不稳定、早期约束被稀释的现象（Chroma 2025 年报告提出的叫法）</td></tr>
         <tr><td>sub-agent</td><td>由主 Agent 派出的独立干活的 Agent，带着自己的干净上下文</td></tr>
+        <tr><td>Harness Engineering</td><td>2026 年 2 月走红的说法：设计 Agent 的运行环境（工具、权限、沙箱、记忆、验证），Agent 犯错就收紧环境，让同类错误不再发生</td></tr>
+        <tr><td>Loop Engineering</td><td>2026 年 6 月走红的说法：不再逐条 prompt Agent，而是设计"替你 prompt Agent"的循环——定时触发、派活、验收、决定下一步</td></tr>
+        <tr><td>ADE</td><td>Agentic Development Environment，多 Agent 编排工作台（如 Orca、T3 Code、Kettu）：在一个界面里调度多个原生 Agent 并行干活</td></tr>
       </tbody>
     </table>
   </div>
@@ -655,12 +660,12 @@ footer .f-title{font-family:var(--serif);font-weight:700;color:var(--ink-2);marg
     <table class="tb">
       <thead><tr><th>名字</th><th>一句话定位</th><th>关键词</th><th>GitHub</th></tr></thead>
       <tbody>
-        <tr><td>Matt Pocock Skills</td><td>小而可组合的 stage skill，本文六个"最小 Skill"的出处</td><td>grilling / to-spec / handoff</td><td><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></td></tr>
-        <tr><td>OpenSpec</td><td>spec-first：把变更先写成可审查的合同</td><td>Proposal、Spec、Tasks</td><td><a href="https://github.com/Fission-AI/OpenSpec" target="_blank" rel="noopener">Fission-AI/OpenSpec</a></td></tr>
-        <tr><td>Superpowers</td><td>skill-first：给 Agent 立工程纪律</td><td>HARD-GATE、TDD</td><td><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></td></tr>
-        <tr><td>Trellis</td><td>structure-first：把任务和项目记忆存进仓库</td><td><span class="term">.trellis/</span>、Journal</td><td><a href="https://github.com/mindfold-ai/Trellis" target="_blank" rel="noopener">mindfold-ai/Trellis</a></td></tr>
-        <tr><td>Get Shit Done（GSD）</td><td>phase-first：给长任务分段、防上下文腐烂</td><td><span class="term">.planning/</span>、wave</td><td><a href="https://github.com/gsd-build/get-shit-done" target="_blank" rel="noopener">gsd-build/get-shit-done</a></td></tr>
-        <tr><td>BMAD</td><td>agile-first：把 AI 协作组织成角色化敏捷团队</td><td>PRD、Story、Retro</td><td><a href="https://github.com/bmad-code-org/BMAD-METHOD" target="_blank" rel="noopener">bmad-code-org/BMAD-METHOD</a></td></tr>
+        <tr><td>Matt Pocock Skills</td><td>小而可组合的 stage skill，本文六个"最小 Skill"的出处；2026 下半年升为"轻量派"旗手</td><td>grilling / to-spec / handoff</td><td><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></td></tr>
+        <tr><td>OpenSpec</td><td>spec-first：把变更先写成可审查的合同；v2 起全面转为 Agent Skills</td><td>Proposal、Spec、Tasks</td><td><a href="https://github.com/Fission-AI/OpenSpec" target="_blank" rel="noopener">Fission-AI/OpenSpec</a></td></tr>
+        <tr><td>Superpowers</td><td>skill-first：给 Agent 立工程纪律；已进 Anthropic 官方插件市场</td><td>HARD-GATE、TDD</td><td><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></td></tr>
+        <tr><td>Trellis</td><td>structure-first：把任务和项目记忆存进仓库（2026 年秋后更新放缓）</td><td><span class="term">.trellis/</span>、Journal</td><td><a href="https://github.com/mindfold-ai/Trellis" target="_blank" rel="noopener">mindfold-ai/Trellis</a></td></tr>
+        <tr><td>Get Shit Done（GSD）</td><td>phase-first：给长任务分段、防上下文腐烂（原仓 2026-06 已归档，社区续作 GSD Core）</td><td><span class="term">.planning/</span>、wave</td><td><a href="https://github.com/open-gsd/gsd-core" target="_blank" rel="noopener">open-gsd/gsd-core</a></td></tr>
+        <tr><td>BMAD</td><td>agile-first：把 AI 协作组织成角色化敏捷团队；v7 基于 Agent Skills 重构</td><td>PRD、Story、Retro</td><td><a href="https://github.com/bmad-code-org/BMAD-METHOD" target="_blank" rel="noopener">bmad-code-org/BMAD-METHOD</a></td></tr>
         <tr><td>OMC</td><td>orchestration-first：多 Agent 编排与运行时治理</td><td>loop authority、hooks</td><td><a href="https://github.com/Yeachan-Heo/oh-my-claudecode" target="_blank" rel="noopener">Yeachan-Heo/oh-my-claudecode</a></td></tr>
       </tbody>
     </table>
@@ -1515,6 +1520,50 @@ Ship       控制交付与接续不确定性</pre>
 
 <hr class="sep">
 
+<hr class="sep">
+
+<!-- ==================== 2026 下半年格局 ==================== -->
+<section id="update-2026">
+  <h2 class="chapter reveal">2026 下半年更新：从工作流到 Harness 与 Loop</h2>
+  <p class="reveal">本文初稿写于 2026 年 7 月。五个月过去，六个阶段的风险地图没有过时，但它上面的工具格局和玩法变了不少。这一节是 2026-12-31 的修订补记，材料来自 X 与 LINUX DO 的最新讨论和各项目官方仓库（版本号为 2026 年 12 月下旬核查值）。</p>
+
+  <h3 class="reveal"><i class="fa-solid fa-layer-group"></i>概念阶梯：prompt → context → harness → loop</h3>
+  <p class="reveal">2026 年方法论热词的演进很清晰：2025 年讲 prompt 与 context engineering，2026 年 2 月 Mitchell Hashimoto 与 OpenAI 把 <strong>Harness Engineering</strong> 推上台面——工程师的工作变成设计 Agent 的运行环境，Agent 每犯一次错，就收紧一次 harness，让同类错误不再发生；6 月 Boris Cherny（Claude Code 作者）说"我不再 prompt Claude 了，我写 loops"，Peter Steinberger 与 Addy Osmani 随即把 <strong>Loop Engineering</strong> 定名：设计替你 prompt Agent 的循环。两者的分工共识是：<em>harness 是机器（单 Agent 的环境与控制），loop 是跑在上面的程序（触发、派活、验收、决定下一步）</em>，loop 的构件是 automations + worktrees + skills + connectors + sub-agents + 外置状态文件。</p>
+  <p class="reveal">放回本文的坐标系：<strong>六阶段解决单次任务的不确定性，harness 解决环境的可靠性，loop 解决无人值守的重复执行。</strong>三层不互相替代。也要听反 hype 的声音：多数开发者其实还不需要 Agent Loop，token 成本和无人值守出错是真实风险——先把六阶段和验证做扎实，再谈 loop。</p>
+
+  <h3 class="reveal"><i class="fa-solid fa-scale-balanced"></i>重型脚手架退潮：轻流程 + 强模型 + 硬验证</h3>
+  <p class="reveal">X 和 LINUX DO 在 2026 下半年形成了高度一致的判断：模型变强之后，过重的 spec/流程框架反而限制发挥、烧 token。Matt Pocock 在 X 上说，他给约 2,000 人上课后最大的反馈是对 BMAD、GSD、Spec Kit 这类框架不满——"把上下文的控制权交出去了"。LINUX DO 上《彻底抛弃 Trellis》一帖（2026-11）是典型样本：楼主把组合从 Trellis+Superpowers 收敛为 OpenSpec + CodeGraph，约束主要写在 AGENTS.md 和两份固定提示词里，人只控制方案选型，审查派两个独立 subagent，评分达标才通过。</p>
+  <p class="reveal">Spec-Driven Development 也没死，但被分层了。Thoughtworks 的 Birgitta Böckeler 把它分成 spec-first（写完就扔）、spec-anchored（保留演进）、spec-as-source（规格即源码），多数人实际落在前两层；"让所有 spec 和所有代码永远同步"被证明是伪命题。曾经最激进的 spec-as-source 路线 Tessl 始终没 GA，2026 年转向技能 registry——这是对重型路线的一次证伪注脚。</p>
+  <blockquote class="pull reveal">
+    <p>2026 年底的共识不是"不要流程"，<br>而是"流程做减法，验证做加法"。</p>
+  </blockquote>
+  <p class="reveal">Verify 的权重在上升：Boris Cherny 2026 年 12 月的年度更新里，唯一不变的一条是"给 Claude 端到端验证自己工作的手段"，并把它写成 verify skill；"别让同一个模型既写又审"、审查 Agent 与执行 Agent 必须不同上下文、审查要有明确通过标准，成为多帖重复的共识句。Ship 则在被自动化：定时 Routines 清死代码、同步文档，CI stewarding 交给 loop，人只做验收。</p>
+
+  <h3 class="reveal"><i class="fa-solid fa-puzzle-piece"></i>底层变化：Agent Skills 成开放标准</h3>
+  <p class="reveal">六套工作流共同转向的底层原因，是 <strong>SKILL.md 格式成了开放标准</strong>：Anthropic 2025 年 10 月推出、12 月发布为开放标准（agentskills.io），2026 年 10 月捐给 Linux Foundation 旗下的 Agentic AI Foundation，官方称 70+ 平台采纳。<span class="term">.agents/skills/</span> 成为跨工具的事实目录，一份 skill 在 Claude Code、Codex、Cursor、Antigravity 之间通用。框架之争因此从"谁的命令体系"变成"谁的纪律与品味"——这正是轻量 skills 派升温、重型框架派降温的机制。</p>
+
+  <h3 class="reveal"><i class="fa-solid fa-people-group"></i>执行形态：ADE 多 Agent 工作台与云端长跑</h3>
+  <p class="reveal">2026 下半年新赛道是 <strong>ADE（Agentic Development Environment）</strong>：Orca、T3 Code、herdr、Alma、Kettu 等在一个界面里调度多个原生 Agent（原模型 + 原 harness，既发挥原生实力又无反代封号风险），一任务一 worktree 隔离并行。多模型编排也从年初的"三 CLI 固定分工"进化为"主控会话 + 子会话/ADE 调度"：大模型做架构与审查、小模型按架构实施、审查打回循环，人管边界不管过程。官方同样在内建编排：Claude Code 的 Dynamic Workflows、Projects、Routines，Codex 的 /goal 与云端任务，把第三方框架的空间压缩到"纪律与品味"层。并行共识仍是隔离优先——"五个 Agent 同时改一个仓库，是最快搞崩代码库的方法"。</p>
+
+  <h3 class="reveal"><i class="fa-solid fa-table-cells"></i>六套工作流的 2026 年底现状</h3>
+  <div class="table-wrap reveal">
+    <table class="tb">
+      <thead><tr><th>工作流</th><th>2026-12 状态</th><th>一句话变化</th></tr></thead>
+      <tbody>
+        <tr><td>Matt Pocock Skills</td><td>v1.3.2（2026-10），持续活跃</td><td>从"个人技能包"升为轻量派旗手；grill-with-docs → to-spec → to-ticket → implement 的路径成体系，步骤非强制可跳</td></tr>
+        <tr><td>OpenSpec</td><td>v2.5.0（2026-12）</td><td>v2.0 砍掉 /opsx:* 命令文件，全面转为 Agent Skills，统一装进 .agents/skills/；旧命令流写法失效</td></tr>
+        <tr><td>Superpowers</td><td>v7.1.0（2026-12）</td><td>进 Anthropic 官方插件市场，支持 16 个 harness；仍是方法论标杆，但"重、啰唆、耗 token"成共识批评</td></tr>
+        <tr><td>Trellis</td><td>2026-09 后无更新证据</td><td>体系完整但被批偏重、维护放缓，催生 mini-trellis 等裁剪版；采用前先核活跃度</td></tr>
+        <tr><td>Get Shit Done</td><td>原仓 2026-06 归档</td><td>原作者失联并有代币争议（fork 方说法），社区续作 open-gsd/gsd-core；旧 npm 包勿再安装</td></tr>
+        <tr><td>BMAD</td><td>v7.3.0（2026-12）</td><td>v7 基于 Agent Skills 地面重构，v6 线冻结；讨论声量沉寂，更像企业/团队存量方案</td></tr>
+        <tr><td>OMC</td><td>持续活跃</td><td>编排定位被 ADE 赛道部分吸收，运行时治理仍是其长项</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="reveal">新对照组也值得认脸：<strong>GitHub Spec Kit</strong>（官方 SDD 基线，2026 年 8 月进 1.0）、<strong>Kiro</strong> 与 <strong>AWS AI-DLC</strong>（厂商把 spec 做成一等公民）、<strong>Addy Osmani agent-skills</strong> 与 <strong>gstack</strong>（技能包新头部）。国产工具里 CodeBuddy、Qoder、ZCode、DSH 在 LINUX DO 讨论中出现，WorkBuddy 偏办公不是开发主力。</p>
+  <p class="reveal">所以落地一节的决策路径要加一条总原则：<strong>先减法，后加法。</strong>默认从轻量 skills + 一份 AGENTS.md + 硬验证开始，哪个阶段反复失控，再给哪个阶段加 Artifact 和 Gate；框架是止痛药，不是保健品。</p>
+</section>
+
 <!-- ==================== 落地：先诊断，再挑工具 ==================== -->
 <section id="landing">
   <h2 class="chapter reveal">落地：先诊断，再挑工具</h2>
@@ -1524,7 +1573,7 @@ Ship       控制交付与接续不确定性</pre>
       <thead><tr><th>你常看到的现象</th><th>先补哪一站</th><th>可以看什么</th></tr></thead>
       <tbody>
         <tr><td>AI 一上来就写偏</td><td>Brainstorm / Design</td><td>轻量访谈 Skill；要设计门禁看 Superpowers，要规范审查看 OpenSpec</td></tr>
-        <tr><td>设计清楚，任务做一半失控</td><td>Plan + 跨会话状态</td><td>垂直切片加验收标准；长任务看 GSD，要项目级任务与 Journal 看 Trellis</td></tr>
+        <tr><td>设计清楚，任务做一半失控</td><td>Plan + 跨会话状态</td><td>垂直切片加验收标准；长任务看 GSD Core，要项目级任务与 Journal 看 Trellis（先核活跃度）</td></tr>
         <tr><td>写得快，Review 总发现遗漏</td><td>Execute / Verify</td><td>测试接缝、缩短反馈命令、Spec/Standards 双轴 Review；Superpowers 管纪律，OMC 编排多 Agent 验证</td></tr>
         <tr><td>接手的人总要翻聊天记录</td><td>Ship</td><td>可引用的 Spec、验证结果和 Handoff；长期跨会话维护再上 Trellis 一类项目闭环</td></tr>
         <tr><td>复杂新产品从零开始</td><td>全流程</td><td>BMAD 的角色与 Artifact 体系；已有敏捷流程的团队可只借用其中几份产物</td></tr>
@@ -1547,7 +1596,7 @@ Ship       控制交付与接续不确定性</pre>
 → Superpowers
 
 长期项目，需要任务状态和项目记忆
-→ Trellis / Get Shit Done
+→ GSD Core（原 GSD 已归档）；Trellis 先核活跃度
 
 复杂产品，需要完整角色化流程
 → BMAD
@@ -1594,6 +1643,7 @@ Ship       控制交付与接续不确定性</pre>
 <footer>
   <div class="f-title">从 AI 写代码到 AI 工作流</div>
   <p>一次需求的两条命，和救回它的六个阶段 · Brainstorm → Design → Plan → Execute → Verify → Ship</p>
+  <p>原作者 czm · 本 fork 于 2026-12-31 结合 X / LINUX DO 最新讨论更新（新增「2026 下半年更新」一节）</p>
 </footer>
 
 <button id="back-top" aria-label="返回顶部" title="返回顶部"><i class="fa-solid fa-arrow-up"></i></button>
