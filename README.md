@@ -6,7 +6,6 @@
 
 - **网页版（推荐）**: https://aigniteluo.github.io/ai-workflow-six-stages/
 - **仓库**: https://github.com/AIgniteLUO/ai-workflow-six-stages（fork 自 czm15053/ai-workflow-six-stages）
-- **视频**: [assets/ai-workflow.mp4](assets/ai-workflow.mp4)
 
 ## 本地预览
 
@@ -19,7 +18,7 @@ python3 -m http.server 8080
 
 以真实贵族体系需求为原型，串联 AI 编程工作流的六个检查点。适合团队分享、培训与二次传播。
 
-作者：czm
+作者：AIgnite（原作 czm）
 
 ## 2026-12-31 更新
 
